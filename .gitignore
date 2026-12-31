@@ -1,0 +1,19 @@
+# Données (seuls les échantillons sont versionnés)
+data/*
+!data/.gitkeep
+!data/sample*
+# Secrets
+.env
+# Python / Spark
+__pycache__/
+.venv/
+spark-warehouse/
+# Java
+target/
+*.class
+# Node
+node_modules/
+dist/
+# IDE
+.idea/
+.vscode/
