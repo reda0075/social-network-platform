@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      NEO4J_PASSWORD: ci-test-password
+    steps:
+      - uses: actions/checkout@v6
+      - name: Validate Docker Compose
+        run: docker compose config --quiet
