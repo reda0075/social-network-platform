@@ -17,7 +17,7 @@ flowchart LR
 
 ## Technologies prévues
 
-PySpark, GraphFrames, Spark MLlib, Neo4j, Java 17, Spring Boot, Spring Data Neo4j, React, Docker Compose, GitHub Actions.
+PySpark, GraphFrames, Spark MLlib, Neo4j, Java 21 (LTS), Spring Boot, Spring Data Neo4j, React, Docker Compose, GitHub Actions.
 
 ## Équipe
 
